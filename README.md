@@ -69,7 +69,7 @@ The star schema is extracted from a PostgreSQL database, allowing automatic refr
 
 
 <a id="income-trends-across-europe"></a>
-### 1. Multi-line Chart — Income Trends Across Europe 📈
+### 1. Multi-line Chart | Income Trends Across Europe 📈
 
 A multi-series line chart illustrating how **income levels change over time** across selected countries and European aggregates.
 
@@ -104,7 +104,7 @@ A multi-series line chart illustrating how **income levels change over time** ac
 - **API configuration:** `REST_COUNTRIES_API_KEY` is required for automatic flag-based color assignment.
 
 <a id="income-by-country"></a>
-### 2. Choropleth Map — Income by Country 🗺️
+### 2. Choropleth Map | Income by Country 🗺️
 
 An interactive **European choropleth map** displaying income values by country for the selected year.
 
